@@ -22,7 +22,7 @@
 <p><a href="https://github.com/YazanNazzal/HakiniScreen"><img src="https://raw.githubusercontent.com/YazanNazzal/YazanNazzal/bf4703b1b1db732b3681593a12f6a6503f1c327b/project-cards/hakini.svg" width="400" alt="HakiniScreen" /></a> <a href="https://king-of-shisha.onrender.com/"><img src="project-cards/king-store.svg" width="400" alt="King of Shisha" /></a></p>
 <p><img src="react-poc.svg" width="400" alt="React Admin Dashboard, proof of concept" /></p>
 <a name="stack"></a><h2>05 / Toolkit</h2><h3>AI coding tools</h3><p><code>Codex</code> <code>Claude Code</code> <code>Cursor</code> <code>GitHub Copilot</code></p>
-<h3>Agent engineering</h3><p><code>Claude API</code> <code>OpenAI API</code> <code>LangChain</code> <code>MCP</code> <code>RAG</code> <code>Python</code></p>
+<h3>Agent engineering</h3><p><code>Claude API</code> <code>OpenAI API</code> <code>MCP</code> <code>RAG</code> <code>Python</code></p>
 <h3>Web &amp; mobile</h3><p><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>JavaScript</code> <code>Tailwind CSS</code> <code>Angular</code> <code>React Native</code> <code>Flutter</code></p>
 <h3>Backend &amp; data</h3><p><code>FastAPI</code> <code>PostgreSQL</code> <code>Supabase</code> <code>C#</code> <code>.NET Core</code> <code>SQL Server</code> <code>MongoDB</code> <code>Firebase</code> <code>REST APIs</code></p>
 <details><summary>More about me</summary><p>Bachelor of Computer System Engineering &mdash; Arab American University, 2016 &ndash; Oct 2021.</p><p>Arabic: Native &middot; English: Professional working.</p></details><hr/>
